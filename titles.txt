@@ -110,3 +110,4 @@ https://comic.naver.com/webtoon/list?titleId=857487
 https://comic.naver.com/webtoon/list?titleId=857685
 https://comic.naver.com/webtoon/list?titleId=858025
 https://comic.naver.com/webtoon/list?titleId=858553
+https://comic.naver.com/webtoon/list?titleId=858297
