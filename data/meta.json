@@ -1,5 +1,5 @@
 {
-  "updatedAtUtc": "2026-12-15T14:00:00+00:00",
+  "updatedAtUtc": "2026-12-15T14:06:39+00:00",
   "titleOrder": [
     "851689",
     "852628",
@@ -109,7 +109,8 @@
     "857685",
     "858025",
     "858553",
-    "858297"
+    "858297",
+    "858573"
   ],
   "titles": {
     "851689": {
@@ -1091,6 +1092,15 @@
       "updatedAtUtc": "2026-12-15T14:00:00+00:00",
       "weekdays": [
         "토"
+      ]
+    },
+    "858573": {
+      "titleName": "빅딜",
+      "pageUrl": "https://comic.naver.com/webtoon/list?titleId=858573",
+      "latestCount": 6686,
+      "updatedAtUtc": "2026-12-15T14:06:39+00:00",
+      "weekdays": [
+        "수"
       ]
     }
   }
